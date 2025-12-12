@@ -1,2 +1,2 @@
-# hotel
+# Hotel Booking Website
 
