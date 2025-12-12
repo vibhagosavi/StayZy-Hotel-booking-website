@@ -1,0 +1,98 @@
+  :root {
+    --teal: #2ec1ac;
+    --teal_hover: #279e9c;
+  }
+
+  * {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .h-font {
+    font-family: 'Merienda', cursive;
+  }
+
+  .nav-custom {
+    color: #555b63;
+  }
+
+
+
+  /* Chrome, Safari, Edge, Opera */
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Firefox */
+  input[type=number] {
+    -moz-appearance: textfield;
+  }
+
+  .custom-bg {
+    background-color: var(--teal);
+    border: 1px solid var(--teal);
+  }
+
+  .custom-bg:hover {
+    background-color: var(--teal_hover);
+    border: 1px solid var(--teal_hover);
+  }
+
+  .h-line {
+    width: 150px !important;
+    height: 3px !important;
+    background: #000 !important;
+    margin: 0 auto !important;
+    display: block !important;
+  }
+
+
+  .custom-alert{
+    position: fixed;
+    top: 80px;
+    right: 25px;
+  } 
+
+  
+
+.hb { 
+    position: fixed;
+    width: 100%; 
+    top: 0; 
+    left: 0;
+    z-index: 11; 
+}
+
+
+#dashboard-menu {
+    position: fixed;
+    height: 100%;
+    z-index: 10;
+    top: 60px; 
+    margin-top: 5px;
+}
+
+#main-content {
+    padding-top: 60px;
+}
+
+@media screen and (max-width: 991px){
+    #dashboard-menu{
+        width: 100%;
+        height: auto;
+        top: 60px; 
+        margin-top: 2px;
+    }
+    #main-content{
+    
+        margin-top: 120px; 
+        padding-left: 0;
+        padding-top: 0;
+    }
+}
+@media screen and (max-width: 1024px){
+    #dashboard-menu{
+        margin-top: 2px;
+    }
+}
